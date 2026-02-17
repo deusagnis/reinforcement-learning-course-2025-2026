@@ -1,0 +1,12 @@
+# Относительный путь к директории с логами.
+log_dir = 'data/logs'
+
+clearml_proj_name = 'RL-practice'
+
+# Rewrite in .secrets.toml
+[clearml]
+api_host = "http://localhost:8008"
+web_host = "http://localhost:8080"
+files_host = "http://localhost:8081"
+access_key = ""
+secret_key = ""
